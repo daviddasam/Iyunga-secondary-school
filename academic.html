@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic - Iyunga Secondary School</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <h2>IYUNGA SECONDARY SCHOOL</h2>
+        <p>Education for Better Future</p>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="about.html">ABOUT US</a></li>
+            <li><a href="academic.html">ACADEMIC</a></li>
+            <li><a href="administration.html">ADMINISTRATION</a></li>
+            <li><a href="news-events.html">NEWS AND EVENTS</a></li>
+            <li><a href="students.html">STUDENTS</a></li>
+            <li><a href="contact.html">CONTACT US</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <h1>Academic Information</h1>
+    <p>Learning and academic activities at Iyunga Secondary School</p>
+</section>
+
+<section class="content-section">
+
+    <div class="section-title">
+        <h2>Our Academic Programs</h2>
+        <p>Explore subjects offered at our school</p>
+    </div>
+
+    <div class="academic-controls">
+
+        <input
+            type="text"
+            id="subjectSearch"
+            placeholder="Search for a subject..."
+        >
+
+        <button id="showSubjects">
+            Show Subjects
+        </button>
+
+    </div>
+
+    <div id="subjectContainer" class="cards"></div>
+
+</section>
+
+<section class="content-section light">
+
+    <div class="section-title">
+        <h2>Academic Information</h2>
+    </div>
+
+    <div class="two-column">
+
+        <div class="content-box">
+
+            <h3>Teaching and Learning</h3>
+
+            <p>
+                Iyunga Secondary School provides a learning environment
+                that supports students in developing knowledge, skills,
+                discipline and creativity.
+            </p>
+
+            <button id="learnButton" class="btn">
+                Learn More
+            </button>
+
+            <p id="extraInfo" style="display: none;">
+                Students participate in classroom lessons, practical
+                activities, examinations, discussions and other
+                academic activities designed to improve their performance.
+            </p>
+
+        </div>
+
+        <div class="content-box">
+
+            <h3>Academic Assessment</h3>
+
+            <p>
+                Students are assessed through class exercises,
+                tests, examinations, assignments and other academic
+                activities.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <div class="footer-container">
+
+        <div class="footer-box">
+            <h3>Iyunga Secondary School</h3>
+            <p>Education for Better Future</p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="academic.html">Academic</a>
+        </div>
+
+        <div class="footer-box">
+            <h3>Contact Information</h3>
+            <p>Mbeya, Tanzania</p>
+            <p>+255712345678</p>
+            <p>info@iyungasecondary.ac.tz</p>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        <p>
+            © <span id="year"></span>
+            Iyunga Secondary School. All Rights Reserved.
+        </p>
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
